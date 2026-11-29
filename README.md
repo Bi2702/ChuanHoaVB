@@ -217,6 +217,9 @@ Muốn trả lại như cũ: bấm **Hoàn tác** (trước khi đóng Excel). S
 
 ## Các phiên bản
 
+**1.1.6**
+- Sửa lỗi từ văn bản thật: tên Đảng ủy xã mất in đậm khi đang chọn một ban; dòng "DỰ THẢO", "MẬT", "KHẨN" bị nhận nhầm là tên loại; dòng trống nhỏ bị giãn to; "T/M ĐẢNG ỦY" bị đổi thành "TM.".
+
 **1.1.5**
 - Nút riêng **Soát chính tả** với khung liệt kê từ nghi sai bên phải; nhận tên 34 tỉnh, 3.321 xã, phường, đặc khu; bắt tên địa danh gõ sai.
 - Hỏi trước khi văn bản lệch khối đang chọn; báo rõ khi văn bản ở chế độ chỉ xem / bị khóa; tạm tắt Theo dõi thay đổi khi chuẩn hóa.
