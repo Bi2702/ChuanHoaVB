@@ -86,10 +86,9 @@ Cách điền:
    có Quốc hiệu thì xét tên cơ quan để chọn Chính quyền / Công an / Quân đội / MTTQ.
 2. Bấm **Chuẩn hóa thể thức**. Add-in sửa khổ A4, lề, phông chữ, Quốc hiệu – Tiêu ngữ / tiêu đề Đảng,
    số ký hiệu, ngày tháng, tên loại, trích yếu, Kính gửi, nội dung, chữ ký, Nơi nhận, số trang;
-   gom chữ lẻ cuối đoạn; dọn văn bản chép về; dò từ nghi sai chính tả.
+   gom chữ lẻ cuối đoạn; dọn văn bản chép về.
+   Văn bản thuộc khối khác với ô **Khối** đang chọn thì add-in hỏi trước chuẩn hóa theo khối nào.
 3. Đọc **báo cáo** hiện ra: phần *Đã chuẩn hóa* và các điểm *Cần kiểm tra trước khi trình ký*.
-   Từ nghi sai chính tả (*nghành, sử lý, tập chung, của của*...) được gắn **ghi chú bên lề** kèm gợi ý sửa;
-   add-in không tự sửa chữ. Sửa xong thì xóa ghi chú: thẻ **Review (Xem lại) → Delete (Xóa)**.
 4. Không ưng ý: bấm **Ctrl+Z** một lần để hoàn tác toàn bộ.
 
 Mẹo: phần đầu văn bản và phần chữ ký nên đặt trong bảng không viền (như văn bản mẫu của add-in).
@@ -122,6 +121,10 @@ Nếu "Kính gửi" được đặt trong bảng tiêu đề, add-in tự đưa 
 **Các trường hợp khác khi chuẩn hóa:**
 - Danh sách **đánh số tự động** (1., 2., gạch đầu dòng) trong nội dung được đổi thành gõ tay để thẳng lề như đoạn văn.
 - Dòng ghi chú trong ngoặc đơn có chữ "kèm theo", ví dụ *(có danh sách trích ngang kèm theo)*: giữ canh giữa, in nghiêng.
+
+**Soát chính tả:** bấm nút **Soát chính tả** (không chạy trong Chuẩn hóa). Khung bên phải liệt kê từ nghi sai
+(*nghành, sử lý, cá bộ, đáng viên*, tên xã / phường gõ sai...) kèm gợi ý; bấm vào dòng để xem trong văn bản,
+rồi **Sửa**, **Sửa tất cả** hoặc **Bỏ qua**. Tên 34 tỉnh và 3.321 xã, phường, đặc khu có sẵn nên không bị báo sai.
 
 ### 3. Văn bản chép từ web, PDF, Zalo
 
@@ -213,6 +216,11 @@ Muốn trả lại như cũ: bấm **Hoàn tác** (trước khi đóng Excel). S
 - Hướng dẫn chi tiết có trong tệp `HuongDan.txt` đi kèm bộ cài.
 
 ## Các phiên bản
+
+**1.1.5**
+- Nút riêng **Soát chính tả** với khung liệt kê từ nghi sai bên phải; nhận tên 34 tỉnh, 3.321 xã, phường, đặc khu; bắt tên địa danh gõ sai.
+- Hỏi trước khi văn bản lệch khối đang chọn; báo rõ khi văn bản ở chế độ chỉ xem / bị khóa; tạm tắt Theo dõi thay đổi khi chuẩn hóa.
+- Sửa lỗi đánh số trang ở một số biên bản, lỗi xóa nhầm chữ trước Shift+Enter / cuối đoạn, dấu chấm tròn danh sách; cập nhật qua proxy.
 
 **1.1.4**
 - Khối Chính quyền: trích yếu V/v in đứng, cỡ 13 (chọn 13-14); ngày tháng ngang dòng "Số:", cách hàng trên 16pt.
