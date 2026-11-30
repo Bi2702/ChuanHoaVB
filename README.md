@@ -58,13 +58,18 @@ Hoặc vào trang [Releases](https://github.com/Bi2702/ChuanHoaVB/releases) và 
 
 ### 1. Đơn vị ban hành (làm 1 lần)
 
-Tab **THỂ THỨC VĂN BẢN**, nhóm **Đơn vị ban hành**. Mỗi khối (Đảng, Chính quyền, Công an, Quân đội, MTTQ)
+Bấm nút **Cài đặt** (tab **THỂ THỨC VĂN BẢN** hoặc tab Home), thẻ **Đơn vị ban hành**. Mỗi khối (Đảng, Chính quyền, Công an, Quân đội, MTTQ)
 có tối đa **9 đơn vị**, mỗi đơn vị có thông tin và tùy chọn thể thức riêng.
 
 - Khối Đảng có sẵn 4 đơn vị: **Đảng ủy xã, Văn phòng Đảng ủy, Ban Xây dựng Đảng, Ủy ban Kiểm tra**.
-- Chọn đơn vị ở ô **Đơn vị** (có cả ở tab Home), rồi điền: *Tên gọi* (tên ngắn trong danh sách, không in ra),
-  *Cấp trên, Cơ quan, Viết tắt, Địa danh, Thẩm quyền, Chức vụ, Họ tên* người ký.
-- **Thêm**: chép đơn vị đang chọn thành đơn vị mới để sửa nhanh. **Xóa**: bỏ đơn vị đang chọn.
+- Chọn khối ở ô **Khối**, bấm một dòng để chọn đơn vị, bấm **Sửa** (hoặc bấm đúp) rồi điền: *Tên gọi* (tên ngắn trong
+  danh sách, không in ra), *Cấp trên, Cơ quan, Viết tắt, Địa danh, Thẩm quyền, Chức vụ, Họ tên* người ký. Trang A4 bên phải
+  cho xem trước; phần tô vàng là chữ đang nhập. Bấm **Lưu**.
+- **Dùng**: chọn đơn vị đứng tên khi tạo mẫu và Chuẩn hóa (dòng có dấu ✓ Đang dùng). Đổi nhanh ở ô **Đơn vị** trên Ribbon.
+- **+ Thêm đơn vị**: tạo đơn vị mới. **Xóa**: bấm 2 lần để xóa đơn vị đang chọn.
+- Thẻ **Tùy chọn thể thức**: cỡ chữ, lề, giãn dòng riêng của đơn vị đang dùng (chỉ chọn trong khoảng quy định cho phép).
+- Thẻ **Cấu hình**: hiện/ẩn nhóm nút ở tab Home; **Xuất cấu hình** ra tệp để cất giữ hoặc chép sang máy khác
+  (máy kia bấm **Nhập cấu hình**); chữ TCVN3 và kiểu đặt dấu (xem mục 2).
 
 Cách điền:
 
@@ -78,18 +83,23 @@ Cách điền:
 | Chức vụ | `BÍ THƯ`, `TRƯỞNG BAN`, `PHÓ CHỦ TỊCH` |
 
 - Tên dài muốn xuống dòng thì gõ dấu `|`.
-- Cách nhanh: mở 1 văn bản đã đúng thể thức của đơn vị → bấm **Lấy từ văn bản đang mở**.
+- Cách nhanh: mở 1 văn bản đã đúng thể thức của đơn vị → bấm **Lấy từ văn bản đang mở** (trong trang Sửa đơn vị).
 
 ### 2. Chuẩn hóa một văn bản có sẵn
 
 1. Mở văn bản, ô **Khối** để *Tự động nhận diện* (khuyên dùng): có "ĐẢNG CỘNG SẢN VIỆT NAM" là khối Đảng,
    có Quốc hiệu thì xét tên cơ quan để chọn Chính quyền / Công an / Quân đội / MTTQ.
-2. Bấm **Chuẩn hóa thể thức**. Add-in sửa khổ A4, lề, phông chữ, Quốc hiệu – Tiêu ngữ / tiêu đề Đảng,
+2. Bấm **Chuẩn hóa thể thức**. Cửa sổ tiến trình hiện các bước đang làm. Add-in sửa khổ A4, lề, phông chữ, Quốc hiệu – Tiêu ngữ / tiêu đề Đảng,
    số ký hiệu, ngày tháng, tên loại, trích yếu, Kính gửi, nội dung, chữ ký, Nơi nhận, số trang;
    gom chữ lẻ cuối đoạn; dọn văn bản chép về.
    Văn bản thuộc khối khác với ô **Khối** đang chọn thì add-in hỏi trước chuẩn hóa theo khối nào.
 3. Đọc **báo cáo** hiện ra: phần *Đã chuẩn hóa* và các điểm *Cần kiểm tra trước khi trình ký*.
 4. Không ưng ý: bấm **Ctrl+Z** một lần để hoàn tác toàn bộ.
+
+**Chữ TCVN3 và kiểu dấu** (Cài đặt → Cấu hình):
+- Văn bản cũ gõ phông **.VnTime, .VnTimeH**: Chuẩn hóa tự đổi sang chữ Unicode, phông Times New Roman (giữ in đậm, nghiêng).
+- **Kiểu đặt dấu thanh**: giữ nguyên (mặc định), kiểu cũ *hòa, khỏe, thủy* hoặc kiểu mới *hoà, khoẻ, thuỷ*.
+  Chỉ đổi vần oa, oe, uy ở cuối từ; không đụng *hoàn, quý*.
 
 Mẹo: phần đầu văn bản và phần chữ ký nên đặt trong bảng không viền (như văn bản mẫu của add-in).
 Văn bản gõ phần đầu bằng Tab, dấu cách hay mỗi dòng một đoạn (không có bảng) vẫn chuẩn hóa được: add-in tự
@@ -98,13 +108,13 @@ dựng lại bảng tiêu đề; đường kẻ gõ bằng ký tự (`───�
 **Văn bản khổ ngang** (biểu mẫu, phụ lục bảng biểu): chỉ chuẩn hóa phần đầu (tên cơ quan, tiêu đề, ngày tháng,
 tên loại); lề trang, nội dung và bảng giữ nguyên.
 
-**Tên cơ quan dài bị rớt dòng:** chọn ở ô **Tên dài**, rồi bấm Chuẩn hóa lại:
+**Tên cơ quan dài bị rớt dòng:** chọn ở ô **Tên cơ quan dài** (Cài đặt → Tùy chọn thể thức), rồi bấm Chuẩn hóa lại:
 - *Hạ cỡ chữ* (khuyên dùng): nới cột tên cơ quan; khối Nhà nước hạ Quốc hiệu 12, Tiêu ngữ và ngày tháng 13, tên cơ quan 12.
 - *Lấn lề trái*: giữ cỡ chữ, bảng tiêu đề lấn sang lề trái tối đa 15 mm.
 
 **Ngày tháng:** khối Đảng đặt ngay dưới dòng "ĐẢNG CỘNG SẢN VIỆT NAM" (ô bên phải dòng số ký hiệu để trống);
 khối Chính quyền đặt ở hàng dưới, ngang dòng "Số:", cách hàng Quốc hiệu - Tiêu ngữ 16pt.
-Trích yếu **V/v** của khối Chính quyền in đứng, cỡ 13 (chọn 13 hoặc 14 ở ô **Trích yếu V/v**).
+Trích yếu **V/v** của khối Chính quyền in đứng, cỡ 13 (chọn 13 hoặc 14 ở ô **Cỡ trích yếu V/v**, Cài đặt → Tùy chọn thể thức).
 
 **Kính gửi / Kính trình nhiều nơi:** gõ mỗi nơi nhận một dòng, bắt đầu bằng dấu `-`:
 
@@ -123,8 +133,9 @@ Nếu "Kính gửi" được đặt trong bảng tiêu đề, add-in tự đưa 
 - Dòng ghi chú trong ngoặc đơn có chữ "kèm theo", ví dụ *(có danh sách trích ngang kèm theo)*: giữ canh giữa, in nghiêng.
 
 **Soát chính tả:** bấm nút **Soát chính tả** (không chạy trong Chuẩn hóa). Khung bên phải liệt kê từ nghi sai
-(*nghành, sử lý, cá bộ, đáng viên*, tên xã / phường gõ sai...) kèm gợi ý; bấm vào dòng để xem trong văn bản,
-rồi **Sửa**, **Sửa tất cả** hoặc **Bỏ qua**. Tên 34 tỉnh và 3.321 xã, phường, đặc khu có sẵn nên không bị báo sai.
+(*nghành, sử lý, cá bộ, đáng viên*, tên xã / phường gõ sai...) kèm gợi ý, chia 3 nhóm **Lỗi / Nên sửa / Lưu ý**.
+Bấm vào dòng để tích chọn và xem câu trong văn bản (trước và sau khi sửa); **Chọn hết** rồi **Sửa các mục đã chọn**
+để sửa nhiều chỗ một lần (Ctrl+Z một lần là hoàn tác cả lượt), hoặc **Bỏ qua**. Tên 34 tỉnh và 3.321 xã, phường, đặc khu có sẵn nên không bị báo sai.
 
 ### 3. Văn bản chép từ web, PDF, Zalo
 
@@ -163,7 +174,7 @@ Thông tin lấy từ **đơn vị đang chọn**; chỗ cần điền được 
 
 ### 7. Tùy chọn thể thức
 
-Nhóm **Tùy chọn: cỡ chữ** và **Tùy chọn: trang, đoạn** trên tab THỂ THỨC VĂN BẢN, lưu riêng cho **đơn vị đang chọn**.
+Bấm **Cài đặt** → thẻ **Tùy chọn thể thức** (nhóm *Cỡ chữ* và *Trang, đoạn*), lưu riêng cho **đơn vị đang dùng**. Bấm **Lưu tùy chọn** để ghi.
 Chỉ chọn được trong khoảng quy định cho phép; *Mặc định* là thông số chuẩn của khối.
 
 | Tùy chọn | Khối Đảng | Khối Nhà nước |
@@ -178,8 +189,8 @@ Chỉ chọn được trong khoảng quy định cho phép; *Mặc định* là 
 | Giãn đoạn | 6, 9, 12 pt | như khối Đảng |
 
 - **Gom chữ lẻ cuối đoạn** (bật sẵn): đoạn có dòng cuối chỉ còn 1 chữ thì co nhẹ khoảng cách chữ (tối đa 0,5 pt) để kéo chữ đó lên.
-- **Về mặc định**: bỏ hết tùy chọn của đơn vị đang chọn.
-- **Hiện ở tab Home**: bỏ tích nếu muốn tab Home gọn hơn.
+- **Về mặc định**: bỏ hết tùy chọn của đơn vị đang dùng.
+- **Hiện nhóm nút ở tab Home** (Cài đặt → Cấu hình): bỏ tích nếu muốn tab Home gọn hơn.
 
 ## Sử dụng trên Excel
 
@@ -211,11 +222,16 @@ Muốn trả lại như cũ: bấm **Hoàn tác** (trước khi đóng Excel). S
 
 - **Không thấy tab trên Word/Excel:** đóng hẳn Word/Excel rồi chạy lại `CaiDat.bat`; nhớ bước *Unblock* trước khi giải nén.
 - **Báo macro bị chặn:** xóa bộ cài cũ, tải lại, làm đủ bước *Unblock* rồi cài lại.
-- **Không thấy nhóm nút ở tab Home:** vào tab THỂ THỨC VĂN BẢN, tích lại ô *Hiện ở tab Home*.
+- **Không thấy nhóm nút ở tab Home:** vào tab THỂ THỨC VĂN BẢN → **Cài đặt** → **Cấu hình**, tích lại ô *Hiện nhóm nút THỂ THỨC VĂN BẢN ở tab Home*.
 - **Cập nhật tự động không chạy:** tải bộ cài mới ở mục [Tải về](#tải-về) và cài lại bằng `CaiDat.bat`.
 - Hướng dẫn chi tiết có trong tệp `HuongDan.txt` đi kèm bộ cài.
 
 ## Các phiên bản
+
+**1.2.0**
+- Giao diện mới kiểu kính: cửa sổ tiến trình khi Chuẩn hóa; hộp **Cài đặt** gom đơn vị ban hành (có trang xem trước), tùy chọn thể thức, xuất / nhập cấu hình; Ribbon gọn hơn.
+- Soát chính tả: nhóm Lỗi / Nên sửa / Lưu ý, tích chọn để sửa nhiều chỗ một lần, xem câu trước và sau khi sửa.
+- Chuẩn hóa tự đổi chữ TCVN3 (.VnTime) sang Unicode; chọn kiểu đặt dấu hòa / hoà.
 
 **1.1.7**
 - Tên cơ quan để ở hai hàng của bảng tiêu đề (cấp trên hàng 1, cơ quan ban hành hàng 2): gom về một ô, cấp trên không đậm, dấu "*" đúng chỗ; tự bỏ dấu "*" bị chèn nhầm trước đó.
