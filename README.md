@@ -217,6 +217,9 @@ Muốn trả lại như cũ: bấm **Hoàn tác** (trước khi đóng Excel). S
 
 ## Các phiên bản
 
+**1.1.7**
+- Tên cơ quan để ở hai hàng của bảng tiêu đề (cấp trên hàng 1, cơ quan ban hành hàng 2): gom về một ô, cấp trên không đậm, dấu "*" đúng chỗ; tự bỏ dấu "*" bị chèn nhầm trước đó.
+
 **1.1.6**
 - Sửa lỗi từ văn bản thật: tên Đảng ủy xã mất in đậm khi đang chọn một ban; dòng "DỰ THẢO", "MẬT", "KHẨN" bị nhận nhầm là tên loại; dòng trống nhỏ bị giãn to; "T/M ĐẢNG ỦY" bị đổi thành "TM.".
 
