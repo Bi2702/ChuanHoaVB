@@ -228,6 +228,10 @@ Muốn trả lại như cũ: bấm **Hoàn tác** (trước khi đóng Excel). S
 
 ## Các phiên bản
 
+**1.2.1**
+- Sửa lỗi bảng tiêu đề 3 hàng (cấp trên | cơ quan, ngày tháng | "*", số) bị 2 dấu "*", ngày tháng lệch; "(Dự thảo)" giữ in nghiêng.
+- Hộp Cài đặt rộng hơn; ô chọn dùng danh sách xổ xuống kiểu mới.
+
 **1.2.0**
 - Giao diện mới kiểu kính: cửa sổ tiến trình khi Chuẩn hóa; hộp **Cài đặt** gom đơn vị ban hành (có trang xem trước), tùy chọn thể thức, xuất / nhập cấu hình; Ribbon gọn hơn.
 - Soát chính tả: nhóm Lỗi / Nên sửa / Lưu ý, tích chọn để sửa nhiều chỗ một lần, xem câu trước và sau khi sửa.
