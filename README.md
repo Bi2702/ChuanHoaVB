@@ -228,6 +228,10 @@ Muốn trả lại như cũ: bấm **Hoàn tác** (trước khi đóng Excel). S
 
 ## Các phiên bản
 
+**1.2.2**
+- Bỏ dòng trống (gõ Enter) trong bảng tiêu đề khi chuẩn hóa.
+- Văn bản Dự thảo: chữ "DỰ THẢO" (kể cả có ngoặc kép) luôn đặt ngay dưới dòng "Số", giữ nguyên chữ.
+
 **1.2.1**
 - Sửa lỗi bảng tiêu đề 3 hàng (cấp trên | cơ quan, ngày tháng | "*", số) bị 2 dấu "*", ngày tháng lệch; "(Dự thảo)" giữ in nghiêng.
 - Hộp Cài đặt rộng hơn; ô chọn dùng danh sách xổ xuống kiểu mới.
