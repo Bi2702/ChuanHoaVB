@@ -228,6 +228,9 @@ Muốn trả lại như cũ: bấm **Hoàn tác** (trước khi đóng Excel). S
 
 ## Các phiên bản
 
+**1.2.4**
+- Văn bản ký trực tiếp (không có T/M, K/T): dòng chức vụ dưới Nơi nhận (VD "CHÁNH VĂN PHÒNG") được đưa vào đúng cột chữ ký bên phải; tự thêm họ tên theo Cài đặt.
+
 **1.2.3**
 - Sửa lỗi Word bị đứng, Ctrl+Z bị khựng sau khi chuẩn hóa: chuẩn hóa nhanh hơn, Ctrl+Z trả văn bản về như cũ.
 - Tự thêm tên cơ quan cấp trên, chức vụ và họ tên người ký theo Cài đặt đơn vị khi văn bản còn thiếu.
