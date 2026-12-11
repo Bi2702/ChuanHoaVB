@@ -228,6 +228,9 @@ Muốn trả lại như cũ: bấm **Hoàn tác** (trước khi đóng Excel). S
 
 ## Các phiên bản
 
+**1.2.6**
+- Thông báo sau khi cập nhật đẹp, rõ hơn (dấu ✔, số phiên bản, liên kết xem nội dung bản mới). Hiện từ lần cập nhật sau bản 1.2.6.
+
 **1.2.5**
 - Tab THỂ THỨC VĂN BẢN gọn hơn: nút Cài đặt rộng hơn; nhóm mới **Thông tin** gồm nút Cập nhật, tên tác giả và số phiên bản.
 
