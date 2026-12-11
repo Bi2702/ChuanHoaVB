@@ -9,7 +9,7 @@ Add-in cho Microsoft Word và Excel giúp trình bày văn bản đúng thể th
 Không cần mã kích hoạt. Add-in không gửi thông tin máy hay đơn vị đi đâu
 (nút Cập nhật chỉ đọc trang phát hành công khai trên GitHub).
 
-Lê Cường Việt - VPĐU xã Kon Plông
+Tác giả: **Lê Cường Việt** - Văn phòng Đảng uỷ xã Kon Plông
 
 ---
 
@@ -227,6 +227,9 @@ Muốn trả lại như cũ: bấm **Hoàn tác** (trước khi đóng Excel). S
 - Hướng dẫn chi tiết có trong tệp `HuongDan.txt` đi kèm bộ cài.
 
 ## Các phiên bản
+
+**1.2.5**
+- Tab THỂ THỨC VĂN BẢN gọn hơn: nút Cài đặt rộng hơn; nhóm mới **Thông tin** gồm nút Cập nhật, tên tác giả và số phiên bản.
 
 **1.2.4**
 - Văn bản ký trực tiếp (không có T/M, K/T): dòng chức vụ dưới Nơi nhận (VD "CHÁNH VĂN PHÒNG") được đưa vào đúng cột chữ ký bên phải; tự thêm họ tên theo Cài đặt.
