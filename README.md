@@ -228,6 +228,11 @@ Muốn trả lại như cũ: bấm **Hoàn tác** (trước khi đóng Excel). S
 
 ## Các phiên bản
 
+**1.2.3**
+- Sửa lỗi Word bị đứng, Ctrl+Z bị khựng sau khi chuẩn hóa: chuẩn hóa nhanh hơn, Ctrl+Z trả văn bản về như cũ.
+- Tự thêm tên cơ quan cấp trên, chức vụ và họ tên người ký theo Cài đặt đơn vị khi văn bản còn thiếu.
+- Trích yếu V/v dài được đưa vào đúng chỗ dưới dòng "Số"; văn bản chép về bị mất bảng chữ ký được dựng lại (Nơi nhận bên trái, chữ ký bên phải).
+
 **1.2.2**
 - Bỏ dòng trống (gõ Enter) trong bảng tiêu đề khi chuẩn hóa.
 - Văn bản Dự thảo: chữ "DỰ THẢO" (kể cả có ngoặc kép) luôn đặt ngay dưới dòng "Số", giữ nguyên chữ.
