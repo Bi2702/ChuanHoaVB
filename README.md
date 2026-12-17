@@ -228,6 +228,11 @@ Muốn trả lại như cũ: bấm **Hoàn tác** (trước khi đóng Excel). S
 
 ## Các phiên bản
 
+**1.2.7**
+- Khối Đảng: cuối văn bản "./." tự đổi thành "." (khối Chính quyền, MTTQ giữ "./.").
+- Bỏ khung viền (Borders) dính ở đoạn văn chép về.
+- Bỏ dòng trống thừa giữa phần đầu và tên loại văn bản (BÁO CÁO, TỜ TRÌNH...).
+
 **1.2.6**
 - Thông báo sau khi cập nhật đẹp, rõ hơn (dấu ✔, số phiên bản, liên kết xem nội dung bản mới). Hiện từ lần cập nhật sau bản 1.2.6.
 
