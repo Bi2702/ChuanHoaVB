@@ -228,6 +228,9 @@ Muốn trả lại như cũ: bấm **Hoàn tác** (trước khi đóng Excel). S
 
 ## Các phiên bản
 
+**1.2.8**
+- Nơi nhận: gạch đầu dòng tự động đổi thành "- " gõ tay sát lề, bỏ mục trống; các mục kết thúc bằng ";", mục cuối bằng ".".
+
 **1.2.7**
 - Khối Đảng: cuối văn bản "./." tự đổi thành "." (khối Chính quyền, MTTQ giữ "./.").
 - Bỏ khung viền (Borders) dính ở đoạn văn chép về.
