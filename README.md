@@ -228,6 +228,11 @@ Muốn trả lại như cũ: bấm **Hoàn tác** (trước khi đóng Excel). S
 
 ## Các phiên bản
 
+**1.2.9**
+- Bảng trong nội dung (lịch công tác, số liệu...) và bảng ở phụ lục sau trang ký giữ nguyên đường kẻ, định dạng; không còn bị nhận nhầm là bảng chữ ký.
+- Văn bản có phụ lục sau trang ký: nhận đúng phần chữ ký của văn bản chính.
+- Tách tên cấp trên và tên cơ quan gõ liền một dòng; tách chữ ký gõ chung dòng với Nơi nhận thành bảng chữ ký.
+
 **1.2.8**
 - Nơi nhận: gạch đầu dòng tự động đổi thành "- " gõ tay sát lề, bỏ mục trống; các mục kết thúc bằng ";", mục cuối bằng ".".
 
