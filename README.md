@@ -205,6 +205,8 @@ Muốn trả lại như cũ: bấm **Hoàn tác** (trước khi đóng Excel). S
 
 ## Cập nhật bản mới
 
+- Từ bản 1.2.10: mỗi ngày, lần đầu mở Word, add-in tự kiểm tra và **hiện thông báo nếu có bản mới**
+  (không có bản mới hoặc không có mạng thì không hiện gì).
 - Bấm nút **Cập nhật** để kiểm tra ngay. Mỗi tuần add-in cũng tự kiểm tra một lần khi bấm *Chuẩn hóa thể thức*
   (không có mạng thì bỏ qua, không báo lỗi).
 - Có bản mới: bấm **Yes** để tải, rồi **đóng hết Word và Excel**. Bản mới tự cài và báo khi xong; mở lại là dùng được.
@@ -227,6 +229,11 @@ Muốn trả lại như cũ: bấm **Hoàn tác** (trước khi đóng Excel). S
 - Hướng dẫn chi tiết có trong tệp `HuongDan.txt` đi kèm bộ cài.
 
 ## Các phiên bản
+
+**1.2.10**
+- Mở Word: tự hiện thông báo khi có bản mới (mỗi ngày kiểm tra một lần).
+- Dấu * gõ ở hàng dưới cùng ô "Số" không còn bị nhân đôi.
+- Bỏ dấu cách thừa ở "ĐẢNG CỘNG SẢN VIỆT NAM", Quốc hiệu, tên cơ quan; báo các đoạn còn nhiều dấu cách liền nhau (kèm số trang).
 
 **1.2.9**
 - Bảng trong nội dung (lịch công tác, số liệu...) và bảng ở phụ lục sau trang ký giữ nguyên đường kẻ, định dạng; không còn bị nhận nhầm là bảng chữ ký.
