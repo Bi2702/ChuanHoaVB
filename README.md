@@ -230,6 +230,9 @@ Muốn trả lại như cũ: bấm **Hoàn tác** (trước khi đóng Excel). S
 
 ## Các phiên bản
 
+**2.1.2**
+- Nút Cập nhật không còn báo "Không tải được bản mới" khi mạng chập chờn: tự tải lại nhiều lần, không được thì tải tiếp ở chế độ nền sau khi đóng Word.
+
 **2.1.1**
 - Tách rõ khối Đảng và khối Nhà nước: văn bản có Quốc hiệu luôn theo khối Chính quyền, văn bản có "ĐẢNG CỘNG SẢN VIỆT NAM" luôn theo khối Đảng, không hỏi, không áp lẫn.
 - Gom Quốc hiệu và Tiêu ngữ đang chia 2 hàng; gom bảng chữ ký chia nhiều hàng; văn bản kèm theo (Quy chế, Phụ lục) bắt đầu ở trang mới; bỏ bảng nổi đè chữ.
