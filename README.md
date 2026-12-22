@@ -230,6 +230,12 @@ Muốn trả lại như cũ: bấm **Hoàn tác** (trước khi đóng Excel). S
 
 ## Các phiên bản
 
+**2.1.1**
+- Tách rõ khối Đảng và khối Nhà nước: văn bản có Quốc hiệu luôn theo khối Chính quyền, văn bản có "ĐẢNG CỘNG SẢN VIỆT NAM" luôn theo khối Đảng, không hỏi, không áp lẫn.
+- Gom Quốc hiệu và Tiêu ngữ đang chia 2 hàng; gom bảng chữ ký chia nhiều hàng; văn bản kèm theo (Quy chế, Phụ lục) bắt đầu ở trang mới; bỏ bảng nổi đè chữ.
+- Trích yếu dài căn giữa, in đậm; sửa "Kính gửi" lệch khi có đường kẻ vẽ tay.
+- Hộp "Đã cập nhật xong" hiện luôn nội dung bản mới; sửa đường dẫn bị lỗi 404.
+
 **2.1.0**
 - Văn bản có hai người ký gõ bằng dấu cách, Tab: tự dựng bảng chữ ký 2 cột, họ tên hai bên ngang nhau (trước đây dính thành một dòng).
 - Soát chính tả: không báo nhầm từ tiếng Anh thông dụng và các cụm đúng (điện tử, tiến hành, chi tiêu…); bắt thêm khoảng 70 lỗi hay gặp (cập nhập, sẳn sàng, đột suất, thực tiển…).
