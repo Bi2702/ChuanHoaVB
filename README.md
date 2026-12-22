@@ -230,6 +230,12 @@ Muốn trả lại như cũ: bấm **Hoàn tác** (trước khi đóng Excel). S
 
 ## Các phiên bản
 
+**2.0.0 – bản hoàn thiện**
+- Bản ổn định, đã kiểm thử đầy đủ trên Word, Excel và 40 văn bản thật.
+- Nhanh hơn 2–4 lần với văn bản dài, nhiều bảng (VD 92 trang: 74 giây còn 27 giây).
+- Chuẩn hóa một lần là xong: dòng trống dính khung viền không còn bị nhận nhầm là đường kẻ dưới trích yếu.
+- Bảng tiêu đề tách nhiều hàng (cấp trên / tên cơ quan / dấu * / Số): chỉ còn một dấu *, bỏ hàng trống.
+
 **1.2.10**
 - Mở Word: tự hiện thông báo khi có bản mới (mỗi ngày kiểm tra một lần).
 - Dấu * gõ ở hàng dưới cùng ô "Số" không còn bị nhân đôi.
