@@ -230,6 +230,9 @@ Muốn trả lại như cũ: bấm **Hoàn tác** (trước khi đóng Excel). S
 
 ## Các phiên bản
 
+**2.1.4**
+- Sửa lỗi nút **Ủng hộ** trong Excel báo "Sub or Function not defined".
+
 **2.1.3**
 - Nút **Các phiên bản**: xem các bản đã phát hành và nội dung cập nhật của từng bản ngay trong Word, Excel.
 - Nút **Ủng hộ**: mã QR chuyển khoản ủng hộ tác giả.
