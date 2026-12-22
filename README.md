@@ -230,6 +230,10 @@ Muốn trả lại như cũ: bấm **Hoàn tác** (trước khi đóng Excel). S
 
 ## Các phiên bản
 
+**2.1.0**
+- Văn bản có hai người ký gõ bằng dấu cách, Tab: tự dựng bảng chữ ký 2 cột, họ tên hai bên ngang nhau (trước đây dính thành một dòng).
+- Soát chính tả: không báo nhầm từ tiếng Anh thông dụng và các cụm đúng (điện tử, tiến hành, chi tiêu…); bắt thêm khoảng 70 lỗi hay gặp (cập nhập, sẳn sàng, đột suất, thực tiển…).
+
 **2.0.0 – bản hoàn thiện**
 - Bản ổn định, đã kiểm thử đầy đủ trên Word, Excel và 40 văn bản thật.
 - Nhanh hơn 2–4 lần với văn bản dài, nhiều bảng (VD 92 trang: 74 giây còn 27 giây).
