@@ -230,6 +230,11 @@ Muốn trả lại như cũ: bấm **Hoàn tác** (trước khi đóng Excel). S
 
 ## Các phiên bản
 
+**2.2.0**
+- Nút **Góp ý**: gõ góp ý, báo lỗi rồi gửi cho tác giả qua Zalo (nội dung được sao chép sẵn, chỉ cần dán và gửi). Văn bản đang mở không được gửi kèm.
+- Giao diện các cửa sổ bo góc, mềm hơn.
+- Chuẩn hóa khối Chính quyền (rà soát trên văn bản thật): hàng số / ngày tháng không còn cách xa phần đầu; trích yếu nhiều dòng giữ đúng định dạng; văn bản kèm theo nhận đúng tên loại, trích yếu; Nơi nhận ngắt dòng Shift+Enter hoặc sau dấu ngắt trang được sửa đúng; bảng chữ ký giữ trên một trang; Kính gửi một nơi nhận nằm gọn một dòng; Quốc hiệu tệp .doc cũ không rớt dòng; chuẩn hóa lần 2 không báo sửa lại.
+
 **2.1.4**
 - Sửa lỗi nút **Ủng hộ** trong Excel báo "Sub or Function not defined".
 
