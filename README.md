@@ -230,6 +230,10 @@ Muốn trả lại như cũ: bấm **Hoàn tác** (trước khi đóng Excel). S
 
 ## Các phiên bản
 
+**2.1.3**
+- Nút **Các phiên bản**: xem các bản đã phát hành và nội dung cập nhật của từng bản ngay trong Word, Excel.
+- Nút **Ủng hộ**: mã QR chuyển khoản ủng hộ tác giả.
+
 **2.1.2**
 - Nút Cập nhật không còn báo "Không tải được bản mới" khi mạng chập chờn: tự tải lại nhiều lần, không được thì tải tiếp ở chế độ nền sau khi đóng Word.
 
