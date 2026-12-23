@@ -20,11 +20,13 @@ Tác giả: **Lê Cường Việt** - Văn phòng Đảng uỷ xã Kon Plông
 - [Sử dụng trên Word](#sử-dụng-trên-word)
   - [1. Đơn vị ban hành](#1-đơn-vị-ban-hành-làm-1-lần)
   - [2. Chuẩn hóa văn bản có sẵn](#2-chuẩn-hóa-một-văn-bản-có-sẵn)
-  - [3. Văn bản chép từ web, PDF, Zalo](#3-văn-bản-chép-từ-web-pdf-zalo)
-  - [4. Số trang và phụ lục](#4-số-trang-và-phụ-lục)
-  - [5. Tạo mục lục](#5-tạo-mục-lục)
-  - [6. Tạo văn bản mẫu](#6-tạo-văn-bản-mẫu)
-  - [7. Tùy chọn thể thức](#7-tùy-chọn-thể-thức)
+  - [3. Chỉ kiểm tra, không sửa](#3-chỉ-kiểm-tra-không-sửa)
+  - [4. Chuẩn hóa cả thư mục](#4-chuẩn-hóa-cả-thư-mục)
+  - [5. Văn bản chép từ web, PDF, Zalo](#5-văn-bản-chép-từ-web-pdf-zalo)
+  - [6. Số trang và phụ lục](#6-số-trang-và-phụ-lục)
+  - [7. Tạo mục lục](#7-tạo-mục-lục)
+  - [8. Tạo văn bản mẫu](#8-tạo-văn-bản-mẫu)
+  - [9. Tùy chọn thể thức](#9-tùy-chọn-thể-thức)
 - [Sử dụng trên Excel](#sử-dụng-trên-excel)
 - [Cập nhật bản mới](#cập-nhật-bản-mới)
 - [Gỡ cài đặt](#gỡ-cài-đặt)
@@ -92,7 +94,7 @@ Cách điền:
 2. Bấm **Chuẩn hóa thể thức**. Cửa sổ tiến trình hiện các bước đang làm. Add-in sửa khổ A4, lề, phông chữ, Quốc hiệu – Tiêu ngữ / tiêu đề Đảng,
    số ký hiệu, ngày tháng, tên loại, trích yếu, Kính gửi, nội dung, chữ ký, Nơi nhận, số trang;
    gom chữ lẻ cuối đoạn; dọn văn bản chép về.
-   Văn bản thuộc khối khác với ô **Khối** đang chọn thì add-in hỏi trước chuẩn hóa theo khối nào.
+   Thể thức Đảng và Nhà nước không bao giờ áp lẫn: ô **Khối** chọn khác thì add-in vẫn theo khối của văn bản.
 3. Đọc **báo cáo** hiện ra: phần *Đã chuẩn hóa* và các điểm *Cần kiểm tra trước khi trình ký*.
 4. Không ưng ý: bấm **Ctrl+Z** một lần để hoàn tác toàn bộ.
 
@@ -137,7 +139,31 @@ Nếu "Kính gửi" được đặt trong bảng tiêu đề, add-in tự đưa 
 Bấm vào dòng để tích chọn và xem câu trong văn bản (trước và sau khi sửa); **Chọn hết** rồi **Sửa các mục đã chọn**
 để sửa nhiều chỗ một lần (Ctrl+Z một lần là hoàn tác cả lượt), hoặc **Bỏ qua**. Tên 34 tỉnh và 3.321 xã, phường, đặc khu có sẵn nên không bị báo sai.
 
-### 3. Văn bản chép từ web, PDF, Zalo
+### 3. Chỉ kiểm tra, không sửa
+
+Dùng khi rà văn bản nơi khác gửi đến, hoặc muốn biết sai chỗ nào trước khi sửa. Mở văn bản → bấm **Chỉ kiểm tra**.
+Khung bên phải liệt kê từng chỗ chưa đúng thể thức, **không sửa gì trong văn bản**:
+
+- **Sai quy định**: khác quy định trong Hướng dẫn 05-HD/VPTW hoặc Nghị định 30/2020/NĐ-CP (lề, cỡ chữ, kiểu chữ, giãn dòng, số trang, thiếu đường kẻ...).
+- **Nên xem lại**: quy định không nêu rõ, người soạn tự quyết (dấu cách thừa, dòng trống, chữ màu, chỗ `[ ... ]` chưa điền...).
+- Bấm một dòng để xem đúng chỗ trong văn bản và câu quy định tương ứng; **Chỗ trước / Chỗ sau** khi sai nhiều chỗ.
+- **Chép kết quả** để dán vào Zalo, email; **Chuẩn hóa văn bản này** nếu muốn sửa luôn; sửa tay xong bấm **Kiểm tra lại**.
+
+Văn bản đang khóa sửa vẫn kiểm tra được.
+
+### 4. Chuẩn hóa cả thư mục
+
+Tab **THỂ THỨC VĂN BẢN** → **Cả thư mục** → **Chọn...** thư mục có văn bản (`.docx`, `.doc`, `.docm`, `.rtf`) → chọn một trong hai việc → **Bắt đầu**:
+
+- **Chuẩn hóa, lưu thành bản mới**: làm trên bản sao, **tệp gốc giữ nguyên**. Bản đã chuẩn hóa nằm ở thư mục con
+  *Đã chuẩn hóa (ngày giờ)*, kèm một báo cáo Word ghi từng tệp còn điểm nào cần xem lại trước khi trình ký.
+- **Chỉ kiểm tra, không sửa**: chỉ lưu một báo cáo Word vào thư mục đã chọn.
+
+Đánh dấu **Gồm cả các thư mục con** nếu văn bản nằm trong nhiều thư mục. Tệp có mật khẩu, đang khóa sửa, bị hỏng, không có chữ
+thì bỏ qua và ghi rõ lý do. Mỗi văn bản theo đúng khối của nó; văn bản thiếu họ tên người ký chỉ được nhắc, không tự điền.
+Trong lúc chạy chưa dùng Word được; bấm **Dừng** thì dừng sau khi xong tệp đang làm.
+
+### 5. Văn bản chép từ web, PDF, Zalo
 
 Khi chuẩn hóa, phần nội dung được dọn tự động:
 
@@ -148,20 +174,20 @@ Khi chuẩn hóa, phần nội dung được dọn tự động:
 
 Phần đầu, tên loại, trích yếu, chữ ký và mục lục được giữ nguyên.
 
-### 4. Số trang và phụ lục
+### 6. Số trang và phụ lục
 
 - Số trang bằng chữ số Ả-rập, **ở giữa đầu trang, cách mép trên 10 mm**, trang thứ nhất không hiện số.
 - **Phụ lục đánh số riêng:** mỗi dòng tiêu đề bắt đầu bằng `PHỤ LỤC` nằm sau phần *Nơi nhận* được tách sang
   trang mới và đánh số lại từ 1.
 - Số trang cũ ở chân trang (VD "Trang 1") được bỏ.
 
-### 5. Tạo mục lục
+### 7. Tạo mục lục
 
 Đặt con trỏ vào chỗ muốn chèn (một dòng trống) → bấm **Tạo mục lục**. Add-in tự nhận các đề mục
 *Phần, Chương, Mục, I., Điều 1., 1. (in đậm), PHỤ LỤC* và lập mục lục có số trang, không đổi chữ hay định dạng
 nội dung. Sửa văn bản xong, bấm lại nút để cập nhật đề mục và số trang.
 
-### 6. Tạo văn bản mẫu
+### 8. Tạo văn bản mẫu
 
 Bấm **Tạo văn bản mẫu** (hoặc *Mẫu khối Đảng / Nhà nước / MTTQ* khi để Tự động nhận diện) và chọn loại.
 Thông tin lấy từ **đơn vị đang chọn**; chỗ cần điền được tô vàng trong dấu `[ ... ]`, số và ngày tháng để trống cho văn thư.
@@ -172,7 +198,7 @@ Thông tin lấy từ **đơn vị đang chọn**; chỗ cần điền được 
 | Nhà nước (20) | Quyết định, Kế hoạch, Báo cáo, Thông báo, Tờ trình, Công văn, Giấy mời, Biên bản, Quyết định ban hành / phê duyệt văn bản, Quy định kèm theo quyết định, Quy chế kèm theo quyết định, Hướng dẫn, Chương trình, Quyết định ủy quyền, Giấy giới thiệu, Công điện, Phiếu chuyển, Nghị quyết (cá biệt), Chỉ thị, Giấy nghỉ phép |
 | MTTQ (12) | Kế hoạch, Báo cáo, Thông báo, Công văn, Giấy mời, Tờ trình, Quyết định, Chương trình phối hợp, Hướng dẫn, Nghị quyết hội nghị, Biên bản, Giấy giới thiệu |
 
-### 7. Tùy chọn thể thức
+### 9. Tùy chọn thể thức
 
 Bấm **Cài đặt** → thẻ **Tùy chọn thể thức** (nhóm *Cỡ chữ* và *Trang, đoạn*), lưu riêng cho **đơn vị đang dùng**. Bấm **Lưu tùy chọn** để ghi.
 Chỉ chọn được trong khoảng quy định cho phép; *Mặc định* là thông số chuẩn của khối.
@@ -194,14 +220,17 @@ Chỉ chọn được trong khoảng quy định cho phép; *Mặc định* là 
 
 ## Sử dụng trên Excel
 
-Mở bảng tính cần in → tab **CHUẨN HÓA IN** → bấm **Chuẩn hóa trang in**. Add-in tự:
+Mở bảng tính cần in → tab **CHUẨN HÓA IN** → bấm **Chuẩn hóa trang in** (sheet đang mở) hoặc **Chuẩn hóa mọi sheet**
+(mọi sheet đang hiện trong tệp). Add-in tự:
 
 - Bật xuống dòng, giãn hàng để không che chữ (kể cả ô gộp); nới cột số bị hiện `####`.
+- Tên biểu, ghi chú dài quá trang in: gộp ô sang phải và xuống dòng.
 - Chọn A4 dọc hoặc ngang theo độ rộng bảng, vừa 1 trang theo chiều ngang.
 - Lặp dòng tiêu đề bảng ở các trang sau, kéo phần người ký về chung trang với cuối bảng.
 - Đánh số "Trang x/y" khi từ 2 trang trở lên; cảnh báo nếu chữ in ra quá nhỏ.
 
-Muốn trả lại như cũ: bấm **Hoàn tác** (trước khi đóng Excel). Sheet đang khóa thì bỏ khóa trước.
+Hàng, cột đang ẩn vẫn giữ ẩn. Khi làm mọi sheet: sheet ẩn, trống, bị khóa, biểu đồ thì bỏ qua và ghi rõ trong báo cáo.
+Muốn trả lại như cũ: bấm **Hoàn tác** (trước khi đóng Excel; trả lại mọi sheet vừa làm). Sheet đang khóa thì bỏ khóa trước.
 
 ## Cập nhật bản mới
 
@@ -229,6 +258,14 @@ Muốn trả lại như cũ: bấm **Hoàn tác** (trước khi đóng Excel). S
 - Hướng dẫn chi tiết có trong tệp `HuongDan.txt` đi kèm bộ cài.
 
 ## Các phiên bản
+
+**2.3.0**
+- Nút **Chỉ kiểm tra**: liệt kê chỗ chưa đúng thể thức kèm câu quy định, bấm từng dòng để xem trong văn bản; không sửa gì trong văn bản.
+- Nút **Cả thư mục**: chuẩn hóa hoặc kiểm tra một lượt mọi tệp Word trong thư mục; làm trên bản sao, có báo cáo từng tệp.
+- Excel: nút **Mọi sheet**; hàng, cột đang ẩn vẫn giữ ẩn; tên biểu, ghi chú dài tự xuống dòng; chữ ký không bị ép vào cột hẹp; chạy nhanh hơn với máy in mạng.
+- Sửa lỗi bản 2.2.0: đề mục "1. ...", "a) ..." in đậm ngay dưới trích yếu bị gộp vào trích yếu.
+- Công văn gõ trích yếu "Về ..." ngoài bảng được đưa đúng chỗ; Tiêu ngữ gõ sai được sửa lại; tên cơ quan cấp trên không bị in đậm khi trùng tên đơn vị đang chọn.
+- Cập nhật an toàn hơn: tệp tải về phải đúng mã SHA-256 mới cài; báo rõ khi Word, Excel còn chạy ngầm nên chưa cài được.
 
 **2.2.0**
 - Nút **Góp ý**: gõ góp ý, báo lỗi rồi gửi cho tác giả qua Zalo (nội dung được sao chép sẵn, chỉ cần dán và gửi). Văn bản đang mở không được gửi kèm.
