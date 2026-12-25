@@ -133,6 +133,9 @@ Nếu "Kính gửi" được đặt trong bảng tiêu đề, add-in tự đưa 
 **Các trường hợp khác khi chuẩn hóa:**
 - Danh sách **đánh số tự động** (1., 2., gạch đầu dòng) trong nội dung được đổi thành gõ tay để thẳng lề như đoạn văn.
 - Dòng ghi chú trong ngoặc đơn có chữ "kèm theo", ví dụ *(có danh sách trích ngang kèm theo)*: giữ canh giữa, in nghiêng.
+- **Đường kẻ, hình vẽ bằng Shapes** (Insert → Shapes): đường gạch chân dưới "Nơi nhận" được thay bằng gạch chân thật (khối Nhà nước: bỏ);
+  đường kẻ dưới trích yếu thay bằng `-----` (khối Đảng) hoặc đường kẻ gắn liền dòng chữ (khối Nhà nước). Ô vuông đánh dấu, sơ đồ,
+  khung chữ, con dấu được giữ đúng chỗ.
 
 **Soát chính tả:** bấm nút **Soát chính tả** (không chạy trong Chuẩn hóa). Khung bên phải liệt kê từ nghi sai
 (*nghành, sử lý, cá bộ, đáng viên*, tên xã / phường gõ sai...) kèm gợi ý, chia 3 nhóm **Lỗi / Nên sửa / Lưu ý**.
@@ -258,6 +261,14 @@ Muốn trả lại như cũ: bấm **Hoàn tác** (trước khi đóng Excel; tr
 - Hướng dẫn chi tiết có trong tệp `HuongDan.txt` đi kèm bộ cài.
 
 ## Các phiên bản
+
+**2.4.0**
+- Gạch chân "Nơi nhận", đường kẻ dưới trích yếu vẽ bằng Shapes không còn đè lên chữ sau khi chuẩn hóa: được thay bằng gạch chân, dấu ngăn cách thật theo từng khối.
+- Ô vuông đánh dấu, sơ đồ, khung chữ, con dấu vẽ bằng Shapes giữ đúng chỗ.
+- Phần chữ ký: chỗ chừa để ký giữ như bản gốc, chức vụ và họ tên không bị cắt sang hai trang; ngắt dòng Shift+Enter, bảng mỗi nơi nhận một hàng, ký tự ẩn được xử lý đúng.
+- Phần đầu: dòng "Số" không còn cách xa dấu `*`; tên cơ quan dài, tên cấp trên nhiều dòng giữ đúng đậm nhạt, ngày tháng không bị rớt dòng.
+- Word không còn tắt ngang khi văn bản có đường kẻ vẽ tay phải đổi chữ .VnTime hoặc kiểu đặt dấu.
+- Văn bản gõ dấu rời (Unicode tổ hợp) được nhận đúng khối, không còn nhầm khối Chính quyền thành khối Đảng.
 
 **2.3.0**
 - Nút **Chỉ kiểm tra**: liệt kê chỗ chưa đúng thể thức kèm câu quy định, bấm từng dòng để xem trong văn bản; không sửa gì trong văn bản.
