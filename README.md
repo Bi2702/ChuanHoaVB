@@ -262,6 +262,12 @@ Muốn trả lại như cũ: bấm **Hoàn tác** (trước khi đóng Excel; tr
 
 ## Các phiên bản
 
+**2.4.1**
+- Tệp soạn bằng WPS Office: phần đầu văn bản không còn bị lệch, khuất chữ; các đoạn lùi đầu dòng đều nhau.
+- Bản kê khai, phiếu, đơn, bản kiểm điểm: dòng ghi chú trong ngoặc dưới tên văn bản vẫn nằm giữa trang; không thêm dấu `-----` khi không có trích yếu.
+- Ngày tháng, chức vụ, họ tên đặt bên phải ở cuối văn bản, "Đơn vị tính: đồng", tên phụ lục căn giữa được giữ đúng chỗ.
+- Có dòng trống giữa trích yếu và dấu `-----` thì bỏ dòng trống, không thêm dấu `-----` thứ hai.
+
 **2.4.0**
 - Gạch chân "Nơi nhận", đường kẻ dưới trích yếu vẽ bằng Shapes không còn đè lên chữ sau khi chuẩn hóa: được thay bằng gạch chân, dấu ngăn cách thật theo từng khối.
 - Ô vuông đánh dấu, sơ đồ, khung chữ, con dấu vẽ bằng Shapes giữ đúng chỗ.
