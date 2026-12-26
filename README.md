@@ -255,12 +255,16 @@ Muốn trả lại như cũ: bấm **Hoàn tác** (trước khi đóng Excel; tr
 ## Gặp lỗi?
 
 - **Không thấy tab trên Word/Excel:** đóng hẳn Word/Excel rồi chạy lại `CaiDat.bat`; nhớ bước *Unblock* trước khi giải nén.
+- **Trình duyệt báo "Đã phát hiện thấy vi-rút" khi tải:** bản 2.4.1 bị Windows Defender chặn vì một dòng lệnh trong tệp cài đặt; bản 2.4.2 đã bỏ dòng đó. Vẫn bị báo thì đừng tắt phần mềm diệt virus, hãy chụp tên virus nó báo gửi cho tác giả.
 - **Báo macro bị chặn:** xóa bộ cài cũ, tải lại, làm đủ bước *Unblock* rồi cài lại.
 - **Không thấy nhóm nút ở tab Home:** vào tab THỂ THỨC VĂN BẢN → **Cài đặt** → **Cấu hình**, tích lại ô *Hiện nhóm nút THỂ THỨC VĂN BẢN ở tab Home*.
 - **Cập nhật tự động không chạy:** tải bộ cài mới ở mục [Tải về](#tải-về) và cài lại bằng `CaiDat.bat`.
 - Hướng dẫn chi tiết có trong tệp `HuongDan.txt` đi kèm bộ cài.
 
 ## Các phiên bản
+
+**2.4.2**
+- Sửa lỗi trình duyệt báo "Đã phát hiện thấy vi-rút", không cho tải bộ cài (Windows Defender chặn vì một dòng lệnh trong `CaiDat.bat`, nay đã bỏ). Chức năng không thay đổi.
 
 **2.4.1**
 - Tệp soạn bằng WPS Office: phần đầu văn bản không còn bị lệch, khuất chữ; các đoạn lùi đầu dòng đều nhau.
