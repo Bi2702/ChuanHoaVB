@@ -237,11 +237,12 @@ Muốn trả lại như cũ: bấm **Hoàn tác** (trước khi đóng Excel; tr
 
 ## Cập nhật bản mới
 
-- Từ bản 1.2.10: mỗi ngày, lần đầu mở Word, add-in tự kiểm tra và **hiện thông báo nếu có bản mới**
-  (không có bản mới hoặc không có mạng thì không hiện gì).
-- Bấm nút **Cập nhật** để kiểm tra ngay. Mỗi tuần add-in cũng tự kiểm tra một lần khi bấm *Chuẩn hóa thể thức*
-  (không có mạng thì bỏ qua, không báo lỗi).
-- Có bản mới: bấm **Yes** để tải, rồi **đóng hết Word và Excel**. Bản mới tự cài và báo khi xong; mở lại là dùng được.
+- Bấm nút **Cập nhật** để xem có bản mới không. Từ bản 2.5.0, add-in không tự kiểm tra, không tự hiện thông báo.
+  Muốn được báo: vào **Cài đặt** → **Cấu hình**, tích ô **Tự thông báo khi có bản mới** (mỗi ngày kiểm tra một lần khi mở Word).
+- Có bản mới: cửa sổ hiện ra cho xem bản đó có gì. Bấm **Tải và cài**: add-in tự tải, rồi mở một cửa sổ nền đen để cài.
+  Lưu văn bản, **đóng hết Word và Excel** là cửa sổ đó tự cài. Thấy *"Cai dat xong"* thì mở lại Word, Excel là dùng được.
+- Đang dùng bản 1.1.0 – 2.4.2: bấm **Cập nhật** → **Yes** → đóng hết Word và Excel, bản mới tự cài.
+- Máy không có Internet: tải tệp `.zip` ở máy khác, chép sang bằng USB, giải nén rồi chạy `CaiDat.bat`.
 - Tệp tải về được kiểm tra mã SHA-256 do GitHub công bố; sai mã thì không cài.
 - Thông tin đơn vị và tùy chọn thể thức được giữ nguyên.
 
@@ -255,7 +256,9 @@ Muốn trả lại như cũ: bấm **Hoàn tác** (trước khi đóng Excel; tr
 ## Gặp lỗi?
 
 - **Không thấy tab trên Word/Excel:** đóng hẳn Word/Excel rồi chạy lại `CaiDat.bat`; nhớ bước *Unblock* trước khi giải nén.
-- **Trình duyệt báo "Đã phát hiện thấy vi-rút" khi tải:** bản 2.4.1 bị Windows Defender chặn vì một dòng lệnh trong tệp cài đặt; bản 2.4.2 đã bỏ dòng đó. Vẫn bị báo thì đừng tắt phần mềm diệt virus, hãy chụp tên virus nó báo gửi cho tác giả.
+- **Trình duyệt báo "Đã phát hiện thấy vi-rút" khi tải:** Windows Defender báo nhầm bản 2.4.1, 2.4.2. Từ bản 2.5.0, add-in bỏ những cách làm dễ bị nghi (tập lệnh PowerShell chạy ẩn); hãy tải bản mới nhất. Vẫn bị báo thì đừng tắt phần mềm diệt virus, hãy chụp tên virus nó báo gửi cho tác giả.
+- **Mở Word báo không đọc được tệp `.dotm`, hoặc mất tab THỂ THỨC VĂN BẢN:** Windows Defender đã xóa nhầm add-in của bản cũ. Tải bản mới nhất ở mục [Tải về](#tải-về) rồi cài lại; thông tin đơn vị đã nhập vẫn còn.
+- **Mở Word hiện hộp lỗi "Run-time error '-2146697211 (800c0005)'":** lỗi của bản 2.4.2 trở về trước trên máy không có Internet. Bấm *End* là dùng tiếp được; cài bản 2.5.0 trở lên thì hết.
 - **Báo macro bị chặn:** xóa bộ cài cũ, tải lại, làm đủ bước *Unblock* rồi cài lại.
 - **Không thấy nhóm nút ở tab Home:** vào tab THỂ THỨC VĂN BẢN → **Cài đặt** → **Cấu hình**, tích lại ô *Hiện nhóm nút THỂ THỨC VĂN BẢN ở tab Home*.
 - **Cập nhật tự động không chạy:** tải bộ cài mới ở mục [Tải về](#tải-về) và cài lại bằng `CaiDat.bat`.
@@ -263,8 +266,15 @@ Muốn trả lại như cũ: bấm **Hoàn tác** (trước khi đóng Excel; tr
 
 ## Các phiên bản
 
+**2.5.0**
+- Làm lại phần cập nhật: bấm **Cập nhật**, xem bản mới có gì, bấm **Tải và cài** một lần; đóng hết Word, Excel là tự cài. Bỏ hẳn tập lệnh PowerShell chạy ẩn, là điểm dễ bị phần mềm diệt virus nghi nhất.
+- Không tự hiện thông báo bản mới nữa: add-in chỉ kiểm tra khi bấm nút **Cập nhật**. Muốn được báo thì tích ô *Tự thông báo khi có bản mới* ở Cài đặt → Cấu hình.
+- Sửa lỗi máy không có Internet mở Word hiện hộp lỗi "Run-time error '-2146697211 (800c0005)'"; mạng nội bộ chặn Internet thì bấm **Cập nhật** không còn làm Word đứng.
+- `CaiDat.bat`: Word, Excel đang mở thì chờ, đóng xong tự cài tiếp, không phải chạy lại.
+- Cửa sổ *Các phiên bản*, *Góp ý*, *Ủng hộ* mở nhanh hơn.
+
 **2.4.2**
-- Sửa lỗi trình duyệt báo "Đã phát hiện thấy vi-rút", không cho tải bộ cài (Windows Defender chặn vì một dòng lệnh trong `CaiDat.bat`, nay đã bỏ). Chức năng không thay đổi.
+- Bỏ một dòng lệnh dễ bị nghi trong `CaiDat.bat`, vì trình duyệt báo "Đã phát hiện thấy vi-rút", không cho tải bộ cài. Chức năng không thay đổi.
 
 **2.4.1**
 - Tệp soạn bằng WPS Office: phần đầu văn bản không còn bị lệch, khuất chữ; các đoạn lùi đầu dòng đều nhau.
