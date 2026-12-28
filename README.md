@@ -6,8 +6,7 @@ Add-in cho Microsoft Word và Excel giúp trình bày văn bản đúng thể th
 - **Chính quyền, Công an, Quân đội, MTTQ**: theo Nghị định 30/2020/NĐ-CP.
 - **Excel**: căn chỉnh trang in A4 cho bảng tính.
 
-Không cần mã kích hoạt. Add-in không gửi thông tin máy hay đơn vị đi đâu
-(nút Cập nhật chỉ đọc trang phát hành công khai trên GitHub).
+Không cần mã kích hoạt. Add-in không dùng mạng, không gửi thông tin máy hay đơn vị đi đâu.
 
 Tác giả: **Lê Cường Việt** - Văn phòng Đảng uỷ xã Kon Plông
 
@@ -21,12 +20,11 @@ Tác giả: **Lê Cường Việt** - Văn phòng Đảng uỷ xã Kon Plông
   - [1. Đơn vị ban hành](#1-đơn-vị-ban-hành-làm-1-lần)
   - [2. Chuẩn hóa văn bản có sẵn](#2-chuẩn-hóa-một-văn-bản-có-sẵn)
   - [3. Chỉ kiểm tra, không sửa](#3-chỉ-kiểm-tra-không-sửa)
-  - [4. Chuẩn hóa cả thư mục](#4-chuẩn-hóa-cả-thư-mục)
-  - [5. Văn bản chép từ web, PDF, Zalo](#5-văn-bản-chép-từ-web-pdf-zalo)
-  - [6. Số trang và phụ lục](#6-số-trang-và-phụ-lục)
-  - [7. Tạo mục lục](#7-tạo-mục-lục)
-  - [8. Tạo văn bản mẫu](#8-tạo-văn-bản-mẫu)
-  - [9. Tùy chọn thể thức](#9-tùy-chọn-thể-thức)
+  - [4. Văn bản chép từ web, PDF, Zalo](#4-văn-bản-chép-từ-web-pdf-zalo)
+  - [5. Số trang và phụ lục](#5-số-trang-và-phụ-lục)
+  - [6. Tạo mục lục](#6-tạo-mục-lục)
+  - [7. Tạo văn bản mẫu](#7-tạo-văn-bản-mẫu)
+  - [8. Tùy chọn thể thức](#8-tùy-chọn-thể-thức)
 - [Sử dụng trên Excel](#sử-dụng-trên-excel)
 - [Cập nhật bản mới](#cập-nhật-bản-mới)
 - [Gỡ cài đặt](#gỡ-cài-đặt)
@@ -154,19 +152,7 @@ Khung bên phải liệt kê từng chỗ chưa đúng thể thức, **không s�
 
 Văn bản đang khóa sửa vẫn kiểm tra được.
 
-### 4. Chuẩn hóa cả thư mục
-
-Tab **THỂ THỨC VĂN BẢN** → **Cả thư mục** → **Chọn...** thư mục có văn bản (`.docx`, `.doc`, `.docm`, `.rtf`) → chọn một trong hai việc → **Bắt đầu**:
-
-- **Chuẩn hóa, lưu thành bản mới**: làm trên bản sao, **tệp gốc giữ nguyên**. Bản đã chuẩn hóa nằm ở thư mục con
-  *Đã chuẩn hóa (ngày giờ)*, kèm một báo cáo Word ghi từng tệp còn điểm nào cần xem lại trước khi trình ký.
-- **Chỉ kiểm tra, không sửa**: chỉ lưu một báo cáo Word vào thư mục đã chọn.
-
-Đánh dấu **Gồm cả các thư mục con** nếu văn bản nằm trong nhiều thư mục. Tệp có mật khẩu, đang khóa sửa, bị hỏng, không có chữ
-thì bỏ qua và ghi rõ lý do. Mỗi văn bản theo đúng khối của nó; văn bản thiếu họ tên người ký chỉ được nhắc, không tự điền.
-Trong lúc chạy chưa dùng Word được; bấm **Dừng** thì dừng sau khi xong tệp đang làm.
-
-### 5. Văn bản chép từ web, PDF, Zalo
+### 4. Văn bản chép từ web, PDF, Zalo
 
 Khi chuẩn hóa, phần nội dung được dọn tự động:
 
@@ -177,20 +163,20 @@ Khi chuẩn hóa, phần nội dung được dọn tự động:
 
 Phần đầu, tên loại, trích yếu, chữ ký và mục lục được giữ nguyên.
 
-### 6. Số trang và phụ lục
+### 5. Số trang và phụ lục
 
 - Số trang bằng chữ số Ả-rập, **ở giữa đầu trang, cách mép trên 10 mm**, trang thứ nhất không hiện số.
 - **Phụ lục đánh số riêng:** mỗi dòng tiêu đề bắt đầu bằng `PHỤ LỤC` nằm sau phần *Nơi nhận* được tách sang
   trang mới và đánh số lại từ 1.
 - Số trang cũ ở chân trang (VD "Trang 1") được bỏ.
 
-### 7. Tạo mục lục
+### 6. Tạo mục lục
 
 Đặt con trỏ vào chỗ muốn chèn (một dòng trống) → bấm **Tạo mục lục**. Add-in tự nhận các đề mục
 *Phần, Chương, Mục, I., Điều 1., 1. (in đậm), PHỤ LỤC* và lập mục lục có số trang, không đổi chữ hay định dạng
 nội dung. Sửa văn bản xong, bấm lại nút để cập nhật đề mục và số trang.
 
-### 8. Tạo văn bản mẫu
+### 7. Tạo văn bản mẫu
 
 Bấm **Tạo văn bản mẫu** (hoặc *Mẫu khối Đảng / Nhà nước / MTTQ* khi để Tự động nhận diện) và chọn loại.
 Thông tin lấy từ **đơn vị đang chọn**; chỗ cần điền được tô vàng trong dấu `[ ... ]`, số và ngày tháng để trống cho văn thư.
@@ -201,7 +187,7 @@ Thông tin lấy từ **đơn vị đang chọn**; chỗ cần điền được 
 | Nhà nước (20) | Quyết định, Kế hoạch, Báo cáo, Thông báo, Tờ trình, Công văn, Giấy mời, Biên bản, Quyết định ban hành / phê duyệt văn bản, Quy định kèm theo quyết định, Quy chế kèm theo quyết định, Hướng dẫn, Chương trình, Quyết định ủy quyền, Giấy giới thiệu, Công điện, Phiếu chuyển, Nghị quyết (cá biệt), Chỉ thị, Giấy nghỉ phép |
 | MTTQ (12) | Kế hoạch, Báo cáo, Thông báo, Công văn, Giấy mời, Tờ trình, Quyết định, Chương trình phối hợp, Hướng dẫn, Nghị quyết hội nghị, Biên bản, Giấy giới thiệu |
 
-### 9. Tùy chọn thể thức
+### 8. Tùy chọn thể thức
 
 Bấm **Cài đặt** → thẻ **Tùy chọn thể thức** (nhóm *Cỡ chữ* và *Trang, đoạn*), lưu riêng cho **đơn vị đang dùng**. Bấm **Lưu tùy chọn** để ghi.
 Chỉ chọn được trong khoảng quy định cho phép; *Mặc định* là thông số chuẩn của khối.
@@ -237,17 +223,16 @@ Muốn trả lại như cũ: bấm **Hoàn tác** (trước khi đóng Excel; tr
 
 ## Cập nhật bản mới
 
-- Bấm nút **Cập nhật** để xem có bản mới không. Từ bản 2.5.0, add-in không tự kiểm tra, không tự hiện thông báo.
-  Muốn được báo: vào **Cài đặt** → **Cấu hình**, tích ô **Tự thông báo khi có bản mới** (mỗi ngày kiểm tra một lần khi mở Word).
-- Có bản mới: cửa sổ hiện ra cho xem bản đó có gì. Bấm **Tải và cài**: add-in tự tải, rồi mở một cửa sổ nền đen để cài.
-  Lưu văn bản, **đóng hết Word và Excel** là cửa sổ đó tự cài. Thấy *"Cai dat xong"* thì mở lại Word, Excel là dùng được.
-- Đang dùng bản 1.1.0 – 2.4.2: bấm **Cập nhật** → **Yes** → đóng hết Word và Excel, bản mới tự cài.
-- Máy không có Internet: tải tệp `.zip` ở máy khác, chép sang bằng USB, giải nén rồi chạy `CaiDat.bat`.
-- Tệp tải về được kiểm tra mã SHA-256 do GitHub công bố; sai mã thì không cài.
-- Thông tin đơn vị và tùy chọn thể thức được giữ nguyên.
+Từ bản 2.6.0, add-in không dùng mạng: không tự kiểm tra, không tự tải, không tự cài bản mới.
 
-> **Đang dùng bản 1.0.0:** bản này chưa tự cài được. Tải bộ cài mới ở mục [Tải về](#tải-về),
-> đóng Word/Excel rồi chạy lại `CaiDat.bat` một lần; từ bản 1.1.0 trở đi sẽ tự cập nhật.
+1. Bấm nút **Cập nhật**: cửa sổ hiện ra ghi số bản đang dùng. Bấm **Mở trang tải**, trình duyệt mở trang phát hành, có ghi bản mới nhất và nội dung.
+2. Trên trang có bản lớn hơn bản đang dùng: tải tệp `ChuanHoaVB_KonPlong.zip` ở mục Assets.
+3. Chuột phải tệp vừa tải → Properties → tích *Unblock* → OK, rồi giải nén.
+4. Lưu văn bản, đóng hết Word và Excel, chạy `CaiDat.bat`. Thấy *"Cai dat xong"* là được.
+
+- Đang dùng bản 1.1.0 – 2.5.0: bấm **Cập nhật** trong Word như trước cũng lên được bản mới, bản đó vẫn tự tải và tự cài.
+- Máy không có Internet: tải tệp `.zip` ở máy khác, chép sang bằng USB, giải nén rồi chạy `CaiDat.bat`.
+- Thông tin đơn vị và tùy chọn thể thức được giữ nguyên.
 
 ## Gỡ cài đặt
 
@@ -256,15 +241,21 @@ Muốn trả lại như cũ: bấm **Hoàn tác** (trước khi đóng Excel; tr
 ## Gặp lỗi?
 
 - **Không thấy tab trên Word/Excel:** đóng hẳn Word/Excel rồi chạy lại `CaiDat.bat`; nhớ bước *Unblock* trước khi giải nén.
-- **Trình duyệt báo "Đã phát hiện thấy vi-rút" khi tải:** Windows Defender báo nhầm bản 2.4.1, 2.4.2. Từ bản 2.5.0, add-in bỏ những cách làm dễ bị nghi (tập lệnh PowerShell chạy ẩn); hãy tải bản mới nhất. Vẫn bị báo thì đừng tắt phần mềm diệt virus, hãy chụp tên virus nó báo gửi cho tác giả.
+- **Trình duyệt hoặc phần mềm diệt vi-rút báo có vi-rút khi tải** (tên có chữ *Macro*, *HEUR*, *Trojan*): các bản trước bị báo nhầm vì add-in biết tự tải bản mới và mở, chép nhiều tệp một lượt. Bản 2.6.0 đã bỏ cả hai; hãy tải bản mới nhất. Vẫn bị báo thì đừng tắt phần mềm diệt virus, hãy chụp màn hình có tên virus và tên phần mềm, gửi cho tác giả.
 - **Mở Word báo không đọc được tệp `.dotm`, hoặc mất tab THỂ THỨC VĂN BẢN:** Windows Defender đã xóa nhầm add-in của bản cũ. Tải bản mới nhất ở mục [Tải về](#tải-về) rồi cài lại; thông tin đơn vị đã nhập vẫn còn.
 - **Mở Word hiện hộp lỗi "Run-time error '-2146697211 (800c0005)'":** lỗi của bản 2.4.2 trở về trước trên máy không có Internet. Bấm *End* là dùng tiếp được; cài bản 2.5.0 trở lên thì hết.
 - **Báo macro bị chặn:** xóa bộ cài cũ, tải lại, làm đủ bước *Unblock* rồi cài lại.
 - **Không thấy nhóm nút ở tab Home:** vào tab THỂ THỨC VĂN BẢN → **Cài đặt** → **Cấu hình**, tích lại ô *Hiện nhóm nút THỂ THỨC VĂN BẢN ở tab Home*.
-- **Cập nhật tự động không chạy:** tải bộ cài mới ở mục [Tải về](#tải-về) và cài lại bằng `CaiDat.bat`.
+- **Bấm Cập nhật ở bản cũ không chạy:** tải bộ cài mới ở mục [Tải về](#tải-về) và cài lại bằng `CaiDat.bat`.
 - Hướng dẫn chi tiết có trong tệp `HuongDan.txt` đi kèm bộ cài.
 
 ## Các phiên bản
+
+**2.6.0**
+- Bỏ nút **Cả thư mục**, vì Viettel Endpoint nghi nhầm tệp add-in Word là mã độc rồi xóa. Cần làm nhiều văn bản thì mở từng tệp rồi bấm **Chuẩn hóa thể thức**.
+- Add-in không còn dùng mạng: bỏ hẳn tự kiểm tra, tự tải, tự cài bản mới, vì phần mềm diệt virus báo nhầm bộ cài là "Macro.Downloader". Nút **Cập nhật** hiện các bước và mở trang tải bằng trình duyệt; nút **Các phiên bản** mở trang phát hành.
+- Bỏ ô *Tự thông báo khi có bản mới* trong Cài đặt. Cách chuẩn hóa văn bản không thay đổi.
+- Sửa lỗi **Xuất cấu hình**, **Nhập cấu hình** không dùng được với thư mục có tên tiếng Việt có dấu (báo "Bad file name or number").
 
 **2.5.0**
 - Làm lại phần cập nhật: bấm **Cập nhật**, xem bản mới có gì, bấm **Tải và cài** một lần; đóng hết Word, Excel là tự cài. Bỏ hẳn tập lệnh PowerShell chạy ẩn, là điểm dễ bị phần mềm diệt virus nghi nhất.
