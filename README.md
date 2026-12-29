@@ -113,16 +113,19 @@ tên loại); lề trang, nội dung và bảng giữ nguyên.
 - *Lấn lề trái*: giữ cỡ chữ, bảng tiêu đề lấn sang lề trái tối đa 15 mm.
 
 **Ngày tháng:** khối Đảng đặt ngay dưới dòng "ĐẢNG CỘNG SẢN VIỆT NAM" (ô bên phải dòng số ký hiệu để trống);
-khối Chính quyền đặt ở hàng dưới, ngang dòng "Số:", cách hàng Quốc hiệu - Tiêu ngữ 16pt.
-Trích yếu **V/v** của khối Chính quyền in đứng, cỡ 13 (chọn 13 hoặc 14 ở ô **Cỡ trích yếu V/v**, Cài đặt → Tùy chọn thể thức).
+khối Chính quyền đặt ở hàng dưới, ngang dòng "Số:", cách hàng Quốc hiệu - Tiêu ngữ 6pt.
+Trích yếu **V/v** của khối Chính quyền in đứng, cỡ 13, cách dòng số, ký hiệu 6pt (chọn cỡ 12 hoặc 13 ở ô **Cỡ trích yếu V/v**, Cài đặt → Tùy chọn thể thức).
 
 **Kính gửi / Kính trình nhiều nơi:** gõ mỗi nơi nhận một dòng, bắt đầu bằng dấu `-`:
 
 ```
 Kính gửi: - Chi bộ thôn 1;
           - Chi bộ thôn 2;
-          - Chi bộ Trường Tiểu học và THCS.
+          - Chi bộ Trường Tiểu học và THCS;
 ```
+
+Khối Đảng: sau mỗi nơi nhận là dấu chấm phẩy, kể cả dòng cuối (HD 05). Các khối khác: dòng cuối là dấu chấm (NĐ 30).
+Gõ dấu khác, hoặc quên dấu, thì add-in tự sửa.
 
 Khi chuẩn hóa, các dòng được canh thẳng hàng với nơi nhận đầu tiên (gõ "Kính gửi:" riêng một dòng, hay dùng
 phím Tab sau dấu ":" đều được); tên dài xuống dòng thì thẳng với chữ sau dấu `-`.
@@ -136,7 +139,8 @@ Nếu "Kính gửi" được đặt trong bảng tiêu đề, add-in tự đưa 
   khung chữ, con dấu được giữ đúng chỗ.
 
 **Soát chính tả:** bấm nút **Soát chính tả** (không chạy trong Chuẩn hóa). Khung bên phải liệt kê từ nghi sai
-(*nghành, sử lý, cá bộ, đáng viên*, tên xã / phường gõ sai...) kèm gợi ý, chia 3 nhóm **Lỗi / Nên sửa / Lưu ý**.
+(*quy đinh, trãi nghiệm, nghành, xâydựng, can bo*, lặp chữ, tên xã / phường gõ sai, thiếu dấu cách sau dấu phẩy, ngày 31/6...)
+kèm lý do và gợi ý, chia 3 nhóm **Lỗi / Nên sửa / Lưu ý**. Soát cả ghi chú cuối trang, khung chữ, đầu trang.
 Bấm vào dòng để tích chọn và xem câu trong văn bản (trước và sau khi sửa); **Chọn hết** rồi **Sửa các mục đã chọn**
 để sửa nhiều chỗ một lần (Ctrl+Z một lần là hoàn tác cả lượt), hoặc **Bỏ qua**. Tên 34 tỉnh và 3.321 xã, phường, đặc khu có sẵn nên không bị báo sai.
 
@@ -250,6 +254,24 @@ Từ bản 2.6.0, add-in không dùng mạng: không tự kiểm tra, không t�
 - Hướng dẫn chi tiết có trong tệp `HuongDan.txt` đi kèm bộ cài.
 
 ## Các phiên bản
+
+**2.6.1**
+- **Soát chính tả bớt sót lỗi:** so với 6.000 cụm từ hay dùng nên bắt được "quy đinh", "chi đạo", "trãi nghiệm", "tần lớp"; bắt thêm chữ viết dính, gõ sót dấu, lặp cụm từ, thiếu dấu cách sau dấu phẩy, sau dấu chấm chưa viết hoa, thiếu dấu đóng ngoặc, ngày tháng không có thật; soát cả ghi chú cuối trang, khung chữ, đầu trang; ghi rõ lý do từng chỗ.
+- Rà lại theo từng mục của **Hướng dẫn 05-HD/VPTW** (chỉ khối Đảng):
+  - họ tên người ký gõ IN HOA không còn bị mất in đậm;
+  - sau mỗi nơi nhận ở *Kính gửi*, *Kính trình* tự chuyển thành dấu chấm phẩy, kể cả khi đặt trong bảng; mỗi căn cứ có gạch ngang ở đầu, dấu chấm phẩy ở cuối;
+  - đúng đậm nhạt khi ký kiêm nhiệm, hai cơ quan cùng ký, xác nhận chữ ký; đúng tên cơ quan ở văn bản của đại hội;
+  - ngày tháng luôn nằm ngay dưới dòng "ĐẢNG CỘNG SẢN VIỆT NAM"; thiếu dấu phẩy sau địa danh thì tự thêm;
+  - đúng cỡ chữ, kiểu chữ "Dự thảo lần 2", "TÀI LIỆU HỘI NGHỊ", tên người soạn thảo, địa chỉ liên hệ; tên phụ lục, tên phần, chương, tên điều in đậm;
+  - mẫu Quy định ghi ký hiệu QĐ; giấy tờ khổ A5 giữ nguyên khổ giấy.
+- Mọi khối: chức vụ, họ tên người ký gõ thêm dấu cách ở đầu dòng tự về đúng giữa; tên cơ quan dài được ngắt dòng theo nghĩa, không ngắt giữa một từ; ngày tháng, nơi nhận không còn bị rớt chữ cuối xuống dòng dưới.
+- Báo cáo và nút **Chỉ kiểm tra** nhắc thêm: họ tên viết IN HOA hoặc có học vị, quân hàm; chức vụ ghi kèm tên cơ quan; tờ trình ghi "Kính gửi" thay vì "Kính trình"; "Như kính gửi" thay vì "Như trên"; tên phần, chương chưa viết IN HOA; cách đánh số phụ lục, thứ tự các điểm.
+- Mọi khối: phần ký chia hai cột bằng Columns không còn bị dồn sang trái; câu có nhắc "Đảng Cộng sản Việt Nam" không còn bị in đậm như tiêu đề; trích yếu không mất đậm một nửa.
+- Mọi khối: quyền hạn và chức vụ gõ chung một dòng được tách đôi; Nơi nhận có mục viết hai dòng không bị chèn dấu chấm phẩy ở giữa; văn bản khổ ngang không còn bị đẩy họ tên người ký sang trang sau.
+- Mọi khối: chữ xám chép từ web, Zalo tự về màu đen; số trang nằm trong khung chữ của mẫu cũ được thay lại; phần chữ ký đặt trong bảng nổi không còn bị đảo sang trái; bỏ trang trắng thừa ở cuối, ở giữa văn bản và trước Phụ lục.
+- Mọi khối: số, ký hiệu gõ thừa dấu cách được viết liền; dòng trống trong văn bản soạn bằng Google Docs không còn bị coi là đường kẻ; tệp có nhiều văn bản nối nhau thì chuẩn hóa trọn văn bản đầu tiên và nhắc tách tệp.
+- Word và Excel: các nút chép chữ (Góp ý, Ủng hộ, Chép kết quả) không còn lúc báo "Đã chép" mà dán ra trống.
+- Khối Nhà nước: trích yếu công văn "V/v ..." cách dòng số, ký hiệu 6pt, cỡ 12 - 13 (bỏ lựa chọn cỡ 14) theo Nghị định 30; dòng "Số" và ngày tháng luôn ngang nhau; số, ký hiệu dài được chừa đủ chỗ trên một dòng.
 
 **2.6.0**
 - Bỏ nút **Cả thư mục**, vì Viettel Endpoint nghi nhầm tệp add-in Word là mã độc rồi xóa. Cần làm nhiều văn bản thì mở từng tệp rồi bấm **Chuẩn hóa thể thức**.
