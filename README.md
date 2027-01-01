@@ -132,7 +132,8 @@ phím Tab sau dấu ":" đều được); tên dài xuống dòng thì thẳng v
 Nếu "Kính gửi" được đặt trong bảng tiêu đề, add-in tự đưa ra ngoài bảng rồi canh như trên.
 
 **Các trường hợp khác khi chuẩn hóa:**
-- Danh sách **đánh số tự động** (1., 2., gạch đầu dòng) trong nội dung được đổi thành gõ tay để thẳng lề như đoạn văn.
+- Danh sách **đánh số tự động** (1., 2., gạch đầu dòng) trong nội dung được đổi thành gõ tay để thẳng lề như đoạn văn. Muốn giữ số tự động thì tích ô
+  **Giữ số, gạch đầu dòng tự động của Word** ở Cài đặt > Cấu hình.
 - Dòng ghi chú trong ngoặc đơn có chữ "kèm theo", ví dụ *(có danh sách trích ngang kèm theo)*: giữ canh giữa, in nghiêng.
 - **Đường kẻ, hình vẽ bằng Shapes** (Insert → Shapes): đường gạch chân dưới "Nơi nhận" được thay bằng gạch chân thật (khối Nhà nước: bỏ);
   đường kẻ dưới trích yếu thay bằng `-----` (khối Đảng) hoặc đường kẻ gắn liền dòng chữ (khối Nhà nước). Ô vuông đánh dấu, sơ đồ,
@@ -254,6 +255,13 @@ Từ bản 2.6.0, add-in không dùng mạng: không tự kiểm tra, không t�
 - Hướng dẫn chi tiết có trong tệp `HuongDan.txt` đi kèm bộ cài.
 
 ## Các phiên bản
+
+**2.7.0**
+- Nút mới **Chuẩn hóa in 1 trang:** văn bản dôi sang trang 2 một ít thì thu lề dưới, giãn đoạn cho vừa một trang; báo cáo ghi rõ lề đã thu.
+- **Người ký theo Cài đặt:** tên cơ quan trùng đơn vị đã nhập mà người ký khác thì đổi theo Cài đặt; cấp phó, khác chức vụ, văn bản năm trước thì hỏi trước.
+- **Tên cơ quan 5 - 6 chữ** ("CÔNG AN PHƯỜNG TRƯƠNG QUANG TRỌNG") nằm trên một dòng; tên đơn vị quân đội mỗi dòng tới 10 chữ.
+- **Kính gửi, Kính trình** lùi vào 3,5 cm.
+- Cài đặt > Cấu hình: ô **Giữ số, gạch đầu dòng tự động của Word** (mặc định tắt).
 
 **2.6.1**
 - **Soát chính tả bớt sót lỗi:** so với 6.000 cụm từ hay dùng nên bắt được "quy đinh", "chi đạo", "trãi nghiệm", "tần lớp"; bắt thêm chữ viết dính, gõ sót dấu, lặp cụm từ, thiếu dấu cách sau dấu phẩy, sau dấu chấm chưa viết hoa, thiếu dấu đóng ngoặc, ngày tháng không có thật; soát cả ghi chú cuối trang, khung chữ, đầu trang; ghi rõ lý do từng chỗ.
