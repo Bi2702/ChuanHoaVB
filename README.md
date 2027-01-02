@@ -3,7 +3,7 @@
 Add-in cho Microsoft Word và Excel giúp trình bày văn bản đúng thể thức:
 
 - **Khối Đảng**: theo Hướng dẫn 05-HD/VPTW.
-- **Chính quyền, Công an, Quân đội, MTTQ**: theo Nghị định 30/2020/NĐ-CP.
+- **Chính quyền, Công an, Quân đội, MTTQ**: theo Nghị định 30/2020/NĐ-CP; riêng Quân đội theo thêm Thông tư 68/2023/TT-BQP.
 - **Excel**: căn chỉnh trang in A4 cho bảng tính.
 
 Không cần mã kích hoạt. Add-in không dùng mạng, không gửi thông tin máy hay đơn vị đi đâu.
@@ -255,6 +255,11 @@ Từ bản 2.6.0, add-in không dùng mạng: không tự kiểm tra, không t�
 - Hướng dẫn chi tiết có trong tệp `HuongDan.txt` đi kèm bộ cài.
 
 ## Các phiên bản
+
+**2.7.2** (chỉ cần người làm bên quân đội cập nhật; các khối khác và Excel giữ nguyên như 2.7.0)
+- Khối **Quân đội** theo thêm **Thông tư 68/2023/TT-BQP:** cỡ chữ cố định cho từng thành phần (Quốc hiệu, Tiêu ngữ, ngày tháng 13; "V/v" 12; nội dung 14).
+- Nhắc khi trước họ tên người ký thiếu cấp bậc hoặc ghi học hàm, học vị; Cài đặt có cấp bậc thì tự thêm.
+- Tên cơ quan viết tắt "BỘ CHQS", "BAN CHQS" không còn bị nhận nhầm là khối Chính quyền.
 
 **2.7.0**
 - Nút mới **Chuẩn hóa in 1 trang:** văn bản dôi sang trang 2 một ít thì thu lề dưới, giãn đoạn cho vừa một trang; báo cáo ghi rõ lề đã thu.
