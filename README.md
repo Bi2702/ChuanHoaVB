@@ -256,6 +256,9 @@ Từ bản 2.6.0, add-in không dùng mạng: không tự kiểm tra, không t�
 
 ## Các phiên bản
 
+**2.7.3** (chỉ cần người làm bên quân đội cập nhật; các khối khác và Excel giữ nguyên như 2.7.0)
+- Khối **Quân đội:** đường kẻ dưới trích yếu dài trong khoảng 1/3 - 2/3 dòng chữ, cân đối ở giữa; đường có sẵn dài quá, ngắn quá, bị lệch thì tự kẻ lại.
+
 **2.7.2** (chỉ cần người làm bên quân đội cập nhật; các khối khác và Excel giữ nguyên như 2.7.0)
 - Khối **Quân đội** theo thêm **Thông tư 68/2023/TT-BQP:** cỡ chữ cố định cho từng thành phần (Quốc hiệu, Tiêu ngữ, ngày tháng 13; "V/v" 12; nội dung 14).
 - Nhắc khi trước họ tên người ký thiếu cấp bậc hoặc ghi học hàm, học vị; Cài đặt có cấp bậc thì tự thêm.
